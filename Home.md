@@ -7,3 +7,4 @@ Welcome to the fantastic-summer wiki!
 * [[배포환경]]
 
 # 기획
+* [[기획]]
